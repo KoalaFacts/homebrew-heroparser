@@ -1,23 +1,23 @@
 class Heroparser < Formula
   desc "High-performance, AI-native CLI tool for tabular data processing"
   homepage "https://github.com/KoalaFacts/HeroParser"
-  version "2.8.1"
+  version "2.8.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/KoalaFacts/HeroParser/releases/download/v2.8.1/heroparser-v2.8.1-osx-x64.tar.gz"
-      sha256 "8710140c924430de4dc71e832f7ef8cda7959ed52a99bf3958c1ff77fd3b1fd3"
+      url "https://github.com/KoalaFacts/HeroParser/releases/download/v2.8.2/heroparser-v2.8.2-osx-x64.tar.gz"
+      sha256 "6d543f4a7028655bab4969e0689954bbc5d085e46fcabbee836c8c4fe2568ead"
     elsif Hardware::CPU.arm?
-      url "https://github.com/KoalaFacts/HeroParser/releases/download/v2.8.1/heroparser-v2.8.1-osx-arm64.tar.gz"
-      sha256 "87fb84c8cac7708c14efaa97832c8cfb1dc492716dfa37638a784aa64201defa"
+      url "https://github.com/KoalaFacts/HeroParser/releases/download/v2.8.2/heroparser-v2.8.2-osx-arm64.tar.gz"
+      sha256 "e44ad6be1f8bd7df7d273b31ac382984b7d4b0b8f1aa66ded34b80b957a49954"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/KoalaFacts/HeroParser/releases/download/v2.8.1/heroparser-v2.8.1-linux-x64.tar.gz"
-      sha256 "e4f851824456172bcc6e6b1a7586f52284e6cfd259dd8bef1ee9e0fd835e91e0"
+      url "https://github.com/KoalaFacts/HeroParser/releases/download/v2.8.2/heroparser-v2.8.2-linux-x64.tar.gz"
+      sha256 "95a5fe679526874a7eb1538855f81903a5e32a7bbad047fe4617c7a49c7a931a"
     end
   end
 
